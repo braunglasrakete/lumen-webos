@@ -1,4 +1,4 @@
-# Lumen Fork
+# Lumen Mod
 
 A fork of https://github.com/ammar027/lumen-webos with the following changes:
 
