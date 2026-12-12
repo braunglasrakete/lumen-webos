@@ -11,7 +11,7 @@
 # The change takes effect after a reboot (memchute reads its policy when it starts). `off` puts the saved lists back.
 # Costs memory: about 60 MB of usable memory while Lumen is in the background. On a TV with little free memory, think twice.
 
-ID=com.ammar027.lumen
+ID=com.braunglasrakete.lumen
 HOME_DIR=/var/lib/homehook
 BEFORE=$HOME_DIR/keepalive-before.json
 DB=/var/preferences/configd_db.json

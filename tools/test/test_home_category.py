@@ -46,8 +46,10 @@ class HomeCategoryTests(unittest.TestCase):
         self.manifest.write_text(json.dumps(self.original, indent=2))
         result = self.apply()
         self.assertEqual(result.get('appCategory'), ['home'])
-        self.assertEqual(result['id'], 'com.ammar027.lumen')
+        self.assertEqual(result['id'], 'com.braunglasrakete.lumen')
         self.assertEqual(result['title'], 'Lumen')
+        self.assertEqual(result['version'], '1.1.5')
+        self.assertIn("'com.braunglasrakete.lumen'", (self.app / 'src/config/constants.ts').read_text())
         self.assertEqual(result['main'], 'index.html')
         self.assertEqual(result['type'], 'web')
 

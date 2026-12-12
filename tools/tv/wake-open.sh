@@ -3,7 +3,7 @@
 # whatever the TV opened itself. Wake-on-LAN resumes the TV straight into Live TV and skips LG Home, so a rule that only replaces LG Home does nothing.
 # Run as root in the background (the Homebrew Channel's startup scripts, or `sh wake-open.sh &`). Switch off by deleting /var/lib/homehook/wake-open.
 # While a wake is open the loop ticks every 0.5 s and starts Lumen each tick until it has stayed in front for SETTLE seconds, or WAKE seconds have passed.
-APP=com.ammar027.lumen
+APP=com.braunglasrakete.lumen
 FLAG=/var/lib/homehook/wake-open
 WAKE=30
 SETTLE=3

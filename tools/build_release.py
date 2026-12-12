@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Builds the .ipk that is published on GitHub Releases: the same app, minus anything that belongs to other people. Run the normal pipeline first (REBUILD.md),
-then: python3 tools/build_release.py   -> release/com.ammar027.lumen_<version>_all.ipk
+then: python3 tools/build_release.py   -> release/com.braunglasrakete.lumen_<version>_all.ipk
 Differences from your own build: no third-party app logos/icon tiles (apps without an icon get a plain tile), and five public-domain paintings
 (Cleveland Museum of Art, CC0) as the bundled wallpapers instead of photographs from Reddit."""
 import glob, json, os, re, shutil, subprocess, sys, urllib.parse

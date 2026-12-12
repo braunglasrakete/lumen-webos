@@ -2,14 +2,14 @@
 """Twelfth patch layer: app name, icon and launch screen (icons come from tools/gen_appicon.py into app/public/). Change the name with APP_NAME=... here and when generating the splash."""
 import json, os, re
 APP = os.path.expanduser('~/Developer/webos-launcher-tvos/app')
-NAME = os.environ.get('APP_NAME', 'Lumen')
+NAME = os.environ.get('APP_NAME', 'Lumen Mod')
 def P(p): return os.path.join(APP, p)
 s = open(P('public/appinfo.json')).read()
 s = re.sub(r'"title": "[^"]*"', f'"title": "{NAME}"', s, 1)
 if '"bgImage"' not in s:
     s = s.replace('"largeIcon": "largeIcon.png",', '"largeIcon": "largeIcon.png",\n  "bgImage": "splash.png",\n  "splashBackground": "splash.png",')
-s = s.replace('"id": "works.partridge.webos-launcher"', '"id": "com.ammar027.lumen"').replace('"vendor": "works.partridge.webos-launcher"', '"vendor": "ammar027"')
-s = s.replace('"version": "1.0.0"', '"version": "1.1.4"')
+s = s.replace('"id": "works.partridge.webos-launcher"', '"id": "com.braunglasrakete.lumen"').replace('"vendor": "works.partridge.webos-launcher"', '"vendor": "braunglasrakete"')
+s = s.replace('"version": "1.0.0"', '"version": "1.1.5"')
 # Declare eligibility only. Selecting Lumen as the default Home is a user action.
 manifest = json.loads(s)
 categories = manifest.setdefault('appCategory', [])
@@ -17,7 +17,7 @@ if 'home' not in categories:
     categories.append('home')
 open(P('public/appinfo.json'), 'w').write(json.dumps(manifest, indent=2) + '\n')
 c = open(P('src/config/constants.ts')).read()
-open(P('src/config/constants.ts'), 'w').write(c.replace("'works.partridge.webos-launcher'", "'com.ammar027.lumen'"))
+open(P('src/config/constants.ts'), 'w').write(c.replace("'works.partridge.webos-launcher'", "'com.braunglasrakete.lumen'"))
 
 # the top-left date and time: smooth, Apple-like type (greyscale smoothing, tabular figures, soft shadow, medium weight)
 css = open(P('src/theme/global.css')).read()

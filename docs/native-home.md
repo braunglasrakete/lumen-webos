@@ -33,7 +33,7 @@ An accepted `setDefaultApp` response alone does not prove that Home works.
 1. Read the registered Lumen metadata.
 
    ```sh
-   luna-send -n 1 luna://com.webos.service.applicationmanager/getAppInfo '{"id":"com.ammar027.lumen","properties":["id","version","appCategory"]}'
+   luna-send -n 1 luna://com.webos.service.applicationmanager/getAppInfo '{"id":"com.braunglasrakete.lumen","properties":["id","version","appCategory"]}'
    ```
 
    The `appInfo.appCategory` array must contain `home`.
@@ -75,12 +75,12 @@ An accepted `setDefaultApp` response alone does not prove that Home works.
 1. Set only the Home category.
 
    ```sh
-   luna-send -n 1 luna://com.webos.service.applicationmanager/setDefaultApp '{"category":"home","appId":"com.ammar027.lumen"}'
+   luna-send -n 1 luna://com.webos.service.applicationmanager/setDefaultApp '{"category":"home","appId":"com.braunglasrakete.lumen"}'
    ```
 
 2. Repeat the default-app read command from the previous section.
 
-   Check that `settings.defaultApps.home` is `com.ammar027.lumen`.
+   Check that `settings.defaultApps.home` is `com.braunglasrakete.lumen`.
    Check that all unrelated entries match the saved response.
 
 3. Test the native Home route.
@@ -95,7 +95,7 @@ An accepted `setDefaultApp` response alone does not prove that Home works.
    luna-send -n 1 luna://com.webos.service.applicationmanager/getForegroundAppInfo '{}'
    ```
 
-   The `appId` must be `com.ammar027.lumen`.
+   The `appId` must be `com.braunglasrakete.lumen`.
    Check that Lumen stays on the screen.
 
 5. Test the physical Home button from an HDMI input.

@@ -8,7 +8,7 @@ class NativeHome(unittest.TestCase):
    path.write_text(json.dumps(original))
    subprocess.run([sys.executable,str(TOOL),'--bindings',str(path)],check=True,capture_output=True)
    actual=json.loads(path.read_text());self.assertEqual(actual['402'],original['402'])
-   for key in ['125','773','774']:self.assertEqual(actual[key],{'action':'launch','id':'com.ammar027.lumen'})
+   for key in ['125','773','774']:self.assertEqual(actual[key],{'action':'launch','id':'com.braunglasrakete.lumen'})
    self.assertEqual(list(actual)[-1],'reload');self.assertFalse(actual['reload'][0].isdigit())
    backup=next(Path(tmp).glob('*.lumen-backup-*'))
    subprocess.run([sys.executable,str(TOOL),'--bindings',str(path),'--restore',str(backup)],check=True)

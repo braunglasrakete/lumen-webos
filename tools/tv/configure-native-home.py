@@ -12,7 +12,7 @@ if a.restore: data=json.loads(a.restore.read_text())
 else:
  data=json.loads(path.read_text())
  backup=path.with_name(path.name+'.lumen-backup-'+str(time.time_ns()));shutil.copy2(path,backup);print('Backup:',backup)
- for code in ['125','773','774']:data[code]={'action':'launch','id':'com.ammar027.lumen'}
+ for code in ['125','773','774']:data[code]={'action':'launch','id':'com.braunglasrakete.lumen'}
 # The native parser scans numeric JSON keys/strings; a numeric reload value before
 # the first mapping can be mistaken for a key code. Put a nonnumeric marker last.
 data.pop('reload',None);data['reload']='lumen-'+str(time.time_ns())

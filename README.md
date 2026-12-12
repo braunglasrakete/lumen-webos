@@ -15,15 +15,17 @@ Tested on a rooted LG C3 77" with Webos 24. Compatibility on other models, earli
 Install the .ipk available in the Releases section.
 This fork is standalone. Installing the original Lumen beforehand is not necessary.
 
+Starting with 1.1.5, Lumen Mod uses the independent application ID `com.braunglasrakete.lumen`. Earlier releases used the upstream ID `com.ammar027.lumen`; the new package installs separately, and existing settings do not automatically migrate. Reconfigure any existing Home/input bindings to the new ID. The original Lumen Gallery companion, if installed, retains its own ID.
+
 ## How to make your TV boot into Lumen
 
 The command you have to send via Terminal (webos dev manager can do that) is
 
-`luna-send-pub -n 1 'luna://com.webos.service.eim/addDevice' '{"appId":"com.ammar027.lumen","pigImage":"","mvpdIcon":""}'`
+`luna-send-pub -n 1 'luna://com.webos.service.eim/addDevice' '{"appId":"com.braunglasrakete.lumen","pigImage":"","mvpdIcon":""}'`
 
 This will add Lumen as a selectable input in LG's home menu. If you set your TV to go straight to last input after switching it on, it'll go directly into the launcher when turning it on. Nothing can be broken by this. It will not replace the default launcher, it will just add homebrew as an input.
 
-If you additionally want to map the launcher to the home button on your remote, use lginputhook and map your home button to `com.ammar027.lumen`.
+If you additionally want to map the launcher to the home button on your remote, use lginputhook and map your home button to `com.braunglasrakete.lumen`.
 
 ## Screenshots
 
