@@ -1,0 +1,15 @@
+{
+  "id": "com.braunglasrakete.lumen",
+  "version": "1.1.5",
+  "type": "web",
+  "title": "Lumen Mod",
+  "appDescription": "Minimalist home screen: apps, inputs and a way back to LG's home.",
+  "iconUri": "https://raw.githubusercontent.com/braunglasrakete/lumen-webos/hbc-repo/stable/icon.png",
+  "sourceUrl": "https://github.com/braunglasrakete/lumen-webos",
+  "rootRequired": true,
+  "ipkUrl": "https://github.com/braunglasrakete/lumen-webos/releases/download/v1.1.5/com.braunglasrakete.lumen_1.1.5_all.ipk",
+  "ipkHash": {
+    "sha256": "bde808f7962b3f15dbc5ac13423ed324870ba231b941268deaa6df201c4b3d99"
+  },
+  "ipkSize": 3277744
+}
